@@ -1,6 +1,6 @@
 {
   "name": "giper_search_app",
-  "version": "0.0.20261229152958",
+  "version": "0.0.20261230144631",
   "exports": {
     "node": {
       "import": "./node.mjs",
